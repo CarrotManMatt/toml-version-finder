@@ -143,6 +143,7 @@ possibly-missing-attribute = "error"
 possibly-missing-import = "error"
 possibly-unresolved-reference = "error"
 redundant-cast = "error"
+redundant-condition = "error"
 redundant-condition-strict = "error"
 unsound-assignment = "error"
 unsound-return = "error"
@@ -152,9 +153,6 @@ unused-ignore-comment = "error"
 
 [tool.uv]
 default-groups = ["dev", "main"]
-no-binary-package = [
-    "pyyaml"  # TODO: Remove building PyYAML from source once they start publishing 3.15 wheels to PyPI (https://github.com/yaml/pyyaml/issues/951)
-]
 no-build = true
 package = false
 required-version = ">=0.6.10"
